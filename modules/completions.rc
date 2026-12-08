@@ -1,0 +1,4 @@
+#!/usr/bin/zsh
+
+autoload -U bashcompinit
+bashcompinit
